@@ -1,0 +1,13 @@
+{
+  "database": {
+    "schema": {
+      "suggestions_v1": {
+        "text": {
+          "type": "text",
+          "description": "The content of the user's suggestion."
+        }
+      }
+    }
+  }
+}
+
